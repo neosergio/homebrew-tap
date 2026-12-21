@@ -1,25 +1,25 @@
 class Didwhat < Formula
   desc "What did I do? Your commits across every git repo under a folder, grouped by day."
   homepage "https://github.com/neosergio/didwhat"
-  version "0.3.1"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/neosergio/didwhat/releases/download/v0.3.1/didwhat-aarch64-apple-darwin.tar.xz"
-      sha256 "0058031f8c785da28a30d9f04630467b0d682030c2e082fdfb354e43d23699b4"
+      url "https://github.com/neosergio/didwhat/releases/download/v0.4.0/didwhat-aarch64-apple-darwin.tar.xz"
+      sha256 "9a0170073ed27460544794a9f0be778fb63c2ee8a4b46d383228c3098c4e920b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/neosergio/didwhat/releases/download/v0.3.1/didwhat-x86_64-apple-darwin.tar.xz"
-      sha256 "ba9a183dc09772a6c336c6d4a6aa1b8a71a2881f02b97674cb282a69b9805d6a"
+      url "https://github.com/neosergio/didwhat/releases/download/v0.4.0/didwhat-x86_64-apple-darwin.tar.xz"
+      sha256 "d855536d53057d84e492876bb5e35459327b8c87c5326a4de9ff5c6bb4437cd5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/neosergio/didwhat/releases/download/v0.3.1/didwhat-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "47e24e7979bb65a38328f6e0485a1c822131927c5fc143a0ea12cacaefb03fb7"
+      url "https://github.com/neosergio/didwhat/releases/download/v0.4.0/didwhat-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "68fab9ddbde785afde2f8c1b243ea3f3fd70e0d332875934e5d25c840e32a8b2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/neosergio/didwhat/releases/download/v0.3.1/didwhat-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "65ef2eaa808bd0e791806bc5e4f4631fb7adc569c03d44f0f3ba8832adb3867a"
+      url "https://github.com/neosergio/didwhat/releases/download/v0.4.0/didwhat-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "bd352ddda3cfaed0cbe17fb8de194a96bccf289c6602e62c16be1b4da11cb5a5"
     end
   end
   license "MIT"
