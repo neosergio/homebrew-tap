@@ -3,12 +3,14 @@
 Homebrew formulae and casks.
 
 ```sh
+brew install neosergio/tap/didwhat
 brew install neosergio/tap/git-wrong-email
 brew install --cask neosergio/tap/latam-keyboard
 ```
 
 | Formula | |
 |---|---|
+| [didwhat](https://github.com/neosergio/didwhat) | Your commits across every git repo under a folder, grouped by day (published by didwhat's release workflow) |
 | [git-wrong-email](https://github.com/neosergio/git-wrong-email) | Refuse commits and pushes made under the wrong email |
 
 | Cask | |
