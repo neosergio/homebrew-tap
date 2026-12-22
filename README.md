@@ -6,6 +6,7 @@ Homebrew formulae and casks.
 brew install neosergio/tap/didwhat
 brew install neosergio/tap/git-wrong-email
 brew install --cask neosergio/tap/latam-keyboard
+brew install --cask neosergio/tap/noonly
 ```
 
 | Formula | |
@@ -16,6 +17,7 @@ brew install --cask neosergio/tap/latam-keyboard
 | Cask | |
 |---|---|
 | [latam-keyboard](https://github.com/neosergio/Latam-Keyboard) | Latin American keyboard layouts for macOS |
+| [noonly](https://github.com/neosergio/noonly-releases) | Work memory stored in Markdown worklogs (checksum printed by its release script) |
 
 ## Releasing a new version of a formula
 
